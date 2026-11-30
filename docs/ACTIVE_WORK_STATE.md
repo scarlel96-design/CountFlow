@@ -16,29 +16,39 @@ APP_WIDE_FULL_UI_UX_RECONSTRUCTION — implementation-first
 
 IN PROGRESS
 
+## ACTIVE_BRANCH
+
+`work/gpt/app-wide-ui-ux-reconstruction`
+
 ## LAST_COMPLETED_ATOMIC_ITEM
 
-Memory-independent project documentation bootstrap created in GitHub.
+- Memory-independent project documentation bootstrap completed.
+- Dedicated GPT reconstruction branch created.
+- App-wide replacement matrix created.
+- Source Integration Gate created.
+- GitHub and ChatGPT Library were searched for actual CountFlow Android source.
 
 ## CURRENT_WORK_ITEM
 
-Prepare the project so future GPT/Codex sessions can resume from repository documents without relying on chat memory.
+Integrate the existing CountFlow Android/Kotlin source into the GPT development branch without creating a divergent replacement project.
 
 ## NEXT_EXECUTABLE_ITEM
 
-When product development resumes, inspect the actual current Android source worktree and map each production surface against `UI_UX_FULL_RECONSTRUCTION.md`.
+As soon as actual product source bytes are accessible:
 
-Do not begin final validation before full UI/UX replacement is implemented.
+1. inventory modules and Gradle structure;
+2. record source baseline;
+3. map production routes against `UI_UX_FULL_RECONSTRUCTION.md`;
+4. mark each surface LEGACY / PARTIAL / REPLACED;
+5. begin implementation with design-system consolidation and App Shell.
 
 ## COMPLETED_MAJOR_SURFACES
 
-Unknown from this documentation-only repository.
+No source-level surface can be verified in this GitHub repository yet.
 
-Latest reported local candidate completed a targeted reconstruction, not the required app-wide full reconstruction.
+Historical reports describe a targeted reconstruction, not the required app-wide full reconstruction.
 
 ## REMAINING_MAJOR_SURFACES
-
-Must be verified against source.
 
 Required final set:
 
@@ -58,9 +68,13 @@ Required final set:
 
 ## KNOWN_BLOCKERS
 
-No repository-level documentation blocker.
+`SOURCE_INTEGRATION_GATE = BLOCKED_BY_SOURCE_AVAILABILITY`
 
-Actual product source is not currently present in this GitHub repository, so source-level implementation status must be read from the actual worktree before editing.
+Current GitHub root contains documentation only.
+
+No accessible CountFlow source archive or Kotlin source tree was found in the connected ChatGPT file library.
+
+Do not generate a new Android project from scratch because it can fork from the existing local product lineage.
 
 ## BUILDABLE_STATE
 
@@ -72,7 +86,9 @@ Do not infer buildability from historical reports.
 
 DEFERRED
 
-Latest reported UX-C candidate had partial physical PASS but full connected/performance closure was not sealed.
+Latest reported UX-C candidate had partial physical PASS, but full connected/performance closure was not sealed.
+
+Final validation remains deferred until App-wide Full Reconstruction implementation is complete.
 
 ## RELEASE_STATE
 
@@ -87,11 +103,14 @@ Latest reported UX-C candidate had partial physical PASS but full connected/perf
 - Codex minimum
 - Same-model work merged
 - No intermediate-report stop
+- Implementation before heavy validation
 - Caveman Stage 1
 - Critical context lossless
 
 ## NEXT_MODEL_BOUNDARY
 
-None yet.
+None.
 
-Remain with the current development model until its unified implementation scope is complete or a real model-boundary escalation is required.
+Remain with GPT for implementation after source integration.
+
+A model boundary is allowed only when a genuine SOL/Terra/Luna responsibility change is required.
